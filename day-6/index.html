@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Personal Profile</h1>
+        <p>Welcome to my website!</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Me</h2>
+            <p>Hello! I am Narayana, a final-year B.Tech CSE student at VIET.</p>
+        </section>
+
+        <section>
+            <h2>My Skills</h2>
+            <button id="toggleSkills">Show / Hide Skills</button>
+
+            <ul id="skillsList" class="hidden">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Python</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Click Event</h2>
+            <p id="message">Click the button below!</p>
+            <button id="clickButton">Click Me</button>
+        </section>
+
+        <section>
+            <h2>Contact Me</h2>
+
+            <form id="contactForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label for="userMessage">Message:</label>
+                <textarea id="userMessage" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="formMessage"></p>
+        </section>
+
+        <section>
+            <h2>Saved Messages</h2>
+            <button id="showMessages">Show Saved Messages</button>
+            <ul id="savedMessages"></ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
