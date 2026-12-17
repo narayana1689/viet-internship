@@ -18,3 +18,6 @@ Thumbs.db
 
 # VS Code workspace settings
 .vscode/
+
+node_modules/
+day-8/dist/

@@ -1,0 +1,13 @@
+
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "strict": true,
+    "rootDir": "day-8",
+    "outDir": "day-8/dist",
+    "skipLibCheck": true
+  },
+  "include": ["day-8/**/*.ts"],
+  "exclude": ["day-8/dist"]
+}
