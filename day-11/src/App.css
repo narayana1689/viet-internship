@@ -1,0 +1,139 @@
+.app {
+    min-height: 100vh;
+}
+
+.header {
+    background: #3730a3;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    margin: 0 0 10px;
+}
+
+.header p {
+    margin: 0;
+}
+
+.dashboard {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.dashboard>h2,
+.student-section>h2 {
+    text-align: center;
+    color: #312e81;
+}
+
+.student-count {
+    text-align: center;
+    font-weight: bold;
+    color: #3730a3;
+}
+
+.form-section {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.form-section h2 {
+    text-align: center;
+    color: #3730a3;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    padding: 11px 16px;
+    border-radius: 6px;
+    background: #3730a3;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #312e81;
+}
+
+.student-section {
+    margin-top: 40px;
+}
+
+.student-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.student-card {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.student-card h2 {
+    color: #3730a3;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skill {
+    background: #e0e7ff;
+    color: #3730a3;
+    padding: 7px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.delete-button {
+    background: #dc2626;
+    margin-top: 12px;
+}
+
+.delete-button:hover {
+    background: #991b1b;
+}
+
+@media (max-width: 750px) {
+    .student-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 500px) {
+    .student-container {
+        grid-template-columns: 1fr;
+    }
+}
