@@ -1,0 +1,192 @@
+.app {
+    min-height: 100vh;
+}
+
+.header {
+    background: #3730a3;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.header h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+}
+
+.header p {
+    margin: 0;
+}
+
+.todo-container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h3 {
+    color: #3730a3;
+    font-size: 28px;
+    margin: 0 0 8px;
+}
+
+.summary-card p {
+    margin: 0;
+    color: #64748b;
+}
+
+.todo-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+.todo-box h2 {
+    color: #312e81;
+    margin-top: 0;
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+}
+
+.task-form input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    border-radius: 7px;
+    padding: 11px 17px;
+    background: #3730a3;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #312e81;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+
+.filters button.selected {
+    background: #3730a3;
+    color: white;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: #f8fafc;
+    padding: 13px;
+    border-radius: 8px;
+}
+
+.task-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.task-label input {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.delete-button {
+    background: #dc2626;
+    flex-shrink: 0;
+}
+
+.delete-button:hover {
+    background: #991b1b;
+}
+
+.empty-message {
+    text-align: center;
+    color: #64748b;
+    padding: 20px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+@media (max-width: 550px) {
+    .header h1 {
+        font-size: 25px;
+    }
+    .summary {
+        gap: 8px;
+    }
+    .summary-card {
+        padding: 14px 5px;
+    }
+    .summary-card h3 {
+        font-size: 22px;
+    }
+    .summary-card p {
+        font-size: 12px;
+    }
+    .todo-box {
+        padding: 16px;
+    }
+    .task-form {
+        flex-direction: column;
+    }
+    .task-form button {
+        width: 100%;
+    }
+}
